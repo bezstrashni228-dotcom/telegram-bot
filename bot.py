@@ -17,10 +17,10 @@ from aiogram.types import (
 )
 from aiogram.enums import ChatMemberStatus
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9211223835:AAH5iAAqwa15EKGDsSbl8hIAwUC8YHf3Jo4")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9252901296:AAHm1PWwmDdqNMW4Ih8JU6yTzG59eDou35U")
 ADMIN_IDS = {
     int(x)
-    for x in os.environ.get("ADMIN_IDS", "8679581943").replace(" ", "").split(",")
+    for x in os.environ.get("ADMIN_IDS", "8290897717").replace(" ", "").split(",")
     if x.strip().lstrip("-").isdigit()
 }
 

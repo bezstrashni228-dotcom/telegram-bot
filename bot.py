@@ -17,7 +17,7 @@ from aiogram.types import (
 )
 from aiogram.enums import ChatMemberStatus
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9211223835:AAGw5k0xkB4vOfq9b2VutUbozRzjuJ_E_pU")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9211223835:AAH5iAAqwa15EKGDsSbl8hIAwUC8YHf3Jo4")
 ADMIN_IDS = {
     int(x)
     for x in os.environ.get("ADMIN_IDS", "8679581943").replace(" ", "").split(",")
